@@ -1,0 +1,23 @@
+.light {
+  background-color: #ffffff;
+  color: #000000;
+  min-height: 100vh;
+  padding: 2rem;
+  transition: all 0.3s ease;
+}
+
+.dark {
+  background-color: #34374c;
+  color: #ffffff;
+  min-height: 100vh;
+  padding: 2rem;
+  transition: all 0.3s ease;
+}
+
+.toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: 20px;
+  outline: none;
+}
